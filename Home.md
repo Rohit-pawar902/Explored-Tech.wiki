@@ -24,6 +24,8 @@ Welcome to the Explored-Tech wiki!
 9. TTL (for checking the remaining time to expire)
     * -1 not have expiry timeout
     * -2 Key does not exists
+10. Stream handing
+11. Pub - Sub
  
 
 
